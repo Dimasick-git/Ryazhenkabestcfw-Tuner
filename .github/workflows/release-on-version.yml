@@ -50,9 +50,7 @@ jobs:
           tag_name: v${{ steps.version.outputs.value }}
           name: Ryazhenka Tuner v${{ steps.version.outputs.value }}
           body: |
-            • Отдельная вкладка «Моды»: только Zelda, настройки на русском и сохранение TotK.
-            • Патчи памяти для Atmosphere 1.12 / HOS 23 с совместимостью старых homebrew, обновлён 8GB payload.
-            • Исправлены загрузки модулей; ресурсы и моды берутся из репозитория Ряженки.
+            В меню модулей появились sys-quick и nx-ovlloader. Для Ryazha-clk 3.7.1 выберите установленную версию Atmosphère от 1.11.2 до 1.12.3. Обновлены загрузки Mission-Control, NX-FanControl и утилиты для батареи. При открытии пакета больше не удаляются настройки и оверлеи.
 
             Распакуйте архив в корень SD. Патч +40 МБ отключает веб-браузер.
           files: Ryazhenkabestcfw_Tuner.zip
